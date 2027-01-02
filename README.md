@@ -69,3 +69,6 @@ Or run directly:
 | `/counts-reset [user]` | Mod | Reset counts for one member or the whole server |
 | `/help` | Everyone | Show command summary |
 | `!sync` | Admin | Force instant slash-command sync in the current server |
+
+And Deployed to a dc server via
+https://fadehost.com/
